@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="id-ID">
 <head>
 <meta charset="utf-8">
